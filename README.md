@@ -119,17 +119,6 @@ python analyze_lstm.py --in-dir outputs_lstm
 
 Each independent run executes inside a dedicated spawned process so TensorFlow memory is reclaimed after every run. Adjust `--n-workers` according to available RAM (roughly 2–4 GB per worker).
 
-### 4. Generate & Curate Manuscript Figures
-```bash
-python plot_mixfho_concept.py
-python plot_benchmark_landscapes.py
-python plot_lstm_cell_mixfho.py
-python prepare_manuscript_figures.py \
-    --tier12-dir outputs_benchmarks/figures \
-    --tier3-dir outputs_lstm/figures \
-    --out-dir manuscript_figures
-```
-
 ---
 
 ## Tier 3 LSTM Hyperparameter Search Space
