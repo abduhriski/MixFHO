@@ -138,7 +138,7 @@ python prepare_manuscript_figures.py \
 | :--- | :---: | :--- | :--- |
 | Learning rate ($\eta$) | `real` | $\eta = 10^{x_0},\; x_0 \in [-4.0, -1.0]$ | $[10^{-4},\; 10^{-1}]$ |
 | Dropout rate | `real` | $x_1 \in [0.0, 0.5]$ | $[0.0,\; 0.5]$ |
-| LSTM hidden units | `ordinal` | $\operatorname{rint}(x_2) \in [4, 128]$ | $\{4, 5, \dots, 128\}$ (125 levels) |
+| LSTM hidden units | `ordinal` | $(x_2) \in [4, 128]$ | $\{4, 5, \dots, 128\}$ (125 levels) |
 | Batch size | `ordinal` | Index $\{0, 1, 2, 3\}$ | $\{16, 32, 64, 128\}$ (4 levels) |
 | Activation function | `categorical` | Nominal index $\{0..11\}$ (12D OHE) | `sigmoid`, `relu`, `elliott`, `tanh`, `elu`, `modified_elliott`, `softplus`, `selu`, `softsign`, `swish`, `rootsig`, `gelu` |
 | Optimizer | `categorical` | Nominal index $\{0..7\}$ (8D OHE) | `sgd`, `adam`, `adagrad`, `rmsprop`, `adadelta`, `nadam`, `ftrl`, `adamax` |
