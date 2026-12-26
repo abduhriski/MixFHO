@@ -1,0 +1,27 @@
+# Python byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Experiment outputs & generated figures
+outputs_benchmarks/
+outputs_benchmarks_smoke/
+outputs_lstm/
+outputs_lstm_smoke/
+hpc_outputs/
+hpc_outputs_lstm/
+manuscript_figures/
+logs*/
+*.log
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
