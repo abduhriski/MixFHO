@@ -29,10 +29,6 @@ Official reference implementation and full 3-tier experimental reproducibility s
 ├── run_lstm_hpo.py                 # Tier 3 BMKG Malang LSTM HPO runner (process-isolated)
 ├── analyze_and_plot.py             # Tier 1 & Tier 2 statistical tests (Excel) & 300-DPI plots
 ├── analyze_lstm.py                 # Tier 3 LSTM statistical tests (Excel) & 300-DPI plots
-├── plot_mixfho_concept.py          # Generates Fig. 1 (MixFHO architecture diagram)
-├── plot_benchmark_landscapes.py    # Generates Fig. S0 (Tier 1 2D base landscapes)
-├── plot_lstm_cell_mixfho.py        # Generates Fig. S8 (MixFHO-LSTM cell & pipeline)
-├── prepare_manuscript_figures.py   # Combines & curates main/supplementary figure panels
 ├── bmkg_processed/
 │   └── bmkg_malang_2015_2026_clean_lstm.csv   # Preprocessed BMKG Malang dataset (Tier 3)
 ├── requirements.txt
